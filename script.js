@@ -1,13 +1,13 @@
-// Play the scenario diagram once, when it is first on screen.
+// Run the automation diagram once when it scrolls into view.
 (function () {
-  var flow = document.querySelector('.flow svg');
-  if (!flow) return;
-  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (still || !('IntersectionObserver' in window)) { flow.classList.add('run'); return; }
+  var svg = document.querySelector('.flow svg');
+  if (!svg) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+    svg.classList.add('run');
+    return;
+  }
   var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { flow.classList.add('run'); io.disconnect(); }
-    });
-  }, { threshold: 0.4 });
-  io.observe(flow);
+    if (entries[0].isIntersecting) { svg.classList.add('run'); io.disconnect(); }
+  }, { threshold: 0.5 });
+  io.observe(svg);
 })();
