@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/", "has": [{ "type": "query", "key": "lang", "value": "fr" }], "destination": "/fr/", "permanent": false }
+  ]
+}

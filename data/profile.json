@@ -1,0 +1,764 @@
+{
+  "name": "Hamza Mohamed Mahamoud",
+  "email": "hamzamohamedmoud@gmail.com",
+  "phone": "+253 77 23 07 24",
+  "phoneHref": "+25377230724",
+  "whatsapp": "https://wa.me/25377230724",
+  "github": "https://github.com/ThegreatHamza",
+  "site": "hamza-mahamoud.vercel.app",
+  "civilSite": "https://ingenieurhamza.vercel.app",
+  "title": {
+    "en": "Web developer, AI agents and automation expert",
+    "fr": "Développeur web, expert en agents IA et en automatisation"
+  },
+  "headline": {
+    "en": "I build web apps, AI agents and automations that small businesses actually run on.",
+    "fr": "Je crée des applications web, des agents IA et des automatisations dont les petites entreprises se servent vraiment."
+  },
+  "lede": {
+    "en": "I take a product from idea to production: database, interface, deployment and the automations around it. Most of what I ship is built for Djibouti and the Horn of Africa: four languages, prices in DJF, and fast on a cheap Android phone.",
+    "fr": "Je mène un produit de l'idée à la mise en ligne : base de données, interface, déploiement et automatisations autour. L'essentiel de ce que je livre est pensé pour Djibouti et la Corne de l'Afrique : quatre langues, prix en DJF, et rapide sur un téléphone Android d'entrée de gamme."
+  },
+  "summary": {
+    "en": "Self-taught developer who takes products from idea to production. I build full-stack web apps on Supabase and Vercel, run a Claude Code orchestrator with 17 specialist agents, and design AI automations on Make.com and self-hosted n8n. My background as a civil engineer and teacher means I build for real users in Djibouti and the Horn of Africa: multilingual (including right-to-left Arabic), priced in DJF and fast on low-cost Android phones. I work quickly with AI and review every change before it ships.",
+    "fr": "Développeur autodidacte, je mène les produits de l'idée à la production. Je développe des applications web full-stack sur Supabase et Vercel, je pilote un orchestrateur Claude Code et 17 agents spécialisés, et je conçois des automatisations IA sur Make.com et n8n auto-hébergé. Ingénieur civil et enseignant de formation, je construis pour de vrais utilisateurs à Djibouti et dans la Corne de l'Afrique : multilingue (arabe de droite à gauche compris), prix en DJF, rapide sur des téléphones Android bon marché. Je travaille vite avec l'IA et je relis chaque modification avant sa mise en ligne."
+  },
+  "location": {
+    "en": "Djibouti (UTC+3), remote friendly",
+    "fr": "Djibouti (UTC+3), travail à distance possible"
+  },
+  "facts": [
+    {
+      "value": "10+",
+      "label": {
+        "en": "apps in production on Vercel",
+        "fr": "applications en production sur Vercel"
+      }
+    },
+    {
+      "value": "37",
+      "label": {
+        "en": "automation scenarios on Make.com",
+        "fr": "scénarios d'automatisation sur Make.com"
+      }
+    },
+    {
+      "value": "17",
+      "label": {
+        "en": "AI agents in my Claude Code team",
+        "fr": "agents IA dans mon équipe Claude Code"
+      }
+    },
+    {
+      "value": "40+",
+      "label": {
+        "en": "public repositories on GitHub",
+        "fr": "dépôts publics sur GitHub"
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "web",
+      "title": {
+        "en": "Web applications",
+        "fr": "Applications web"
+      },
+      "text": {
+        "en": "Full-stack apps with accounts, roles, dashboards and payments, mobile-first and multilingual, including right-to-left Arabic.",
+        "fr": "Applications full-stack avec comptes, rôles, tableaux de bord et paiements, pensées pour le mobile et multilingues, y compris l'arabe de droite à gauche."
+      },
+      "items": {
+        "en": [
+          "React, Next.js, TypeScript",
+          "Supabase: Postgres, Auth, row-level security",
+          "Vercel, Git, GitHub"
+        ],
+        "fr": [
+          "React, Next.js, TypeScript",
+          "Supabase : Postgres, Auth, sécurité au niveau des lignes",
+          "Vercel, Git, GitHub"
+        ]
+      }
+    },
+    {
+      "id": "agents",
+      "title": {
+        "en": "AI agents",
+        "fr": "Agents IA"
+      },
+      "text": {
+        "en": "Agent systems that research, write, build and report, with a human approval step before anything is sent or published.",
+        "fr": "Des systèmes d'agents qui cherchent, rédigent, construisent et rendent compte, avec une validation humaine avant tout envoi ou publication."
+      },
+      "items": {
+        "en": [
+          "Claude Code orchestrator and subagents",
+          "Prompt engineering, MCP tools",
+          "OpenRouter, OpenAI, Gemini"
+        ],
+        "fr": [
+          "Orchestrateur et sous-agents Claude Code",
+          "Prompt engineering, outils MCP",
+          "OpenRouter, OpenAI, Gemini"
+        ]
+      }
+    },
+    {
+      "id": "auto",
+      "title": {
+        "en": "Automation",
+        "fr": "Automatisation"
+      },
+      "text": {
+        "en": "Workflows that answer customers, log reports, generate documents and send emails while you work on something else.",
+        "fr": "Des workflows qui répondent aux clients, enregistrent les rapports, génèrent les documents et envoient les e-mails pendant que vous travaillez sur autre chose."
+      },
+      "items": {
+        "en": [
+          "Make.com, self-hosted n8n",
+          "Telegram and WhatsApp bots",
+          "Google Sheets, Docs, Forms, Gmail"
+        ],
+        "fr": [
+          "Make.com, n8n auto-hébergé",
+          "Bots Telegram et WhatsApp",
+          "Google Sheets, Docs, Forms, Gmail"
+        ]
+      }
+    }
+  ],
+  "feature": {
+    "name": "Tiir",
+    "url": "https://tiir.vercel.app",
+    "code": "https://github.com/ThegreatHamza/Tiir",
+    "kind": {
+      "en": "Construction management platform",
+      "fr": "Plateforme de gestion de chantier"
+    },
+    "pitch": {
+      "en": "One system for contractors in Djibouti and Ethiopia, from the first estimate to the last invoice.",
+      "fr": "Un seul outil pour les entreprises du BTP à Djibouti et en Éthiopie, du premier devis à la dernière facture."
+    },
+    "problem": {
+      "en": "Small contractors price in Excel, plan on paper and invoice by hand, so nobody sees the real margin until the job is over.",
+      "fr": "Les petites entreprises chiffrent sur Excel, planifient sur papier et facturent à la main : personne ne voit la vraie marge avant la fin du chantier."
+    },
+    "built": {
+      "en": "Ten modules on one dataset: estimating, planning, an offline site diary, costs and earned value, client billing, procurement and stock, payroll, equipment, quality and a client portal. A quantity entered once drives the schedule, the budget and the invoice.",
+      "fr": "Dix modules sur une seule base : chiffrage, planning, journal de chantier hors ligne, coûts et valeur acquise, facturation client, achats et stock, paie, matériel, qualité et portail client. Une quantité saisie une fois alimente le planning, le budget et la facture."
+    },
+    "details": {
+      "en": "French, English, Arabic (right-to-left) and Somali. DJF, ETB and USD. Eight user roles enforced with row-level security.",
+      "fr": "Français, anglais, arabe (de droite à gauche) et somali. DJF, ETB et USD. Huit rôles utilisateurs protégés par la sécurité au niveau des lignes."
+    },
+    "stack": [
+      "React 18",
+      "TypeScript",
+      "TanStack Query",
+      "Supabase",
+      "Edge Functions",
+      "SheetJS",
+      "Vitest"
+    ],
+    "images": [
+      {
+        "src": "img/tiir-dash.webp",
+        "alt": {
+          "en": "Tiir dashboard with project margins and cash flow",
+          "fr": "Tableau de bord Tiir avec marges et trésorerie des projets"
+        }
+      },
+      {
+        "src": "img/tiir-projects.webp",
+        "alt": {
+          "en": "Tiir project list",
+          "fr": "Liste des projets dans Tiir"
+        }
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "PlaceRambo",
+      "kind": {
+        "en": "Classifieds marketplace",
+        "fr": "Petites annonces"
+      },
+      "img": "img/placerambo.webp",
+      "url": "https://placerampo.vercel.app",
+      "code": "https://github.com/ThegreatHamza/PlaceRambo",
+      "text": {
+        "en": "Cars, bajajs, electronics, clothes, land and homes for Djibouti. Anyone can post an ad without an account; four languages, prices in DJF.",
+        "fr": "Voitures, bajajs, électronique, vêtements, terrains et logements à Djibouti. On publie une annonce sans créer de compte ; quatre langues, prix en DJF."
+      },
+      "stack": [
+        "React 19",
+        "Vite",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "Menu Djib",
+      "kind": {
+        "en": "Restaurant ordering",
+        "fr": "Commande au restaurant"
+      },
+      "img": "img/menu.webp",
+      "url": "https://menu-djib.vercel.app",
+      "code": "https://github.com/ThegreatHamza/Menu-Djib",
+      "text": {
+        "en": "QR menus and WhatsApp ordering. Owners build their menu and print a QR code per table; orders arrive on a realtime staff board and on WhatsApp.",
+        "fr": "Menus QR et commande par WhatsApp. Le restaurateur crée sa carte et imprime un QR code par table ; les commandes arrivent en temps réel sur l'écran du personnel et sur WhatsApp."
+      },
+      "stack": [
+        "Next.js 14",
+        "TypeScript",
+        "Tailwind",
+        "Supabase Realtime",
+        "Zod"
+      ]
+    },
+    {
+      "name": "ClassDjib",
+      "kind": {
+        "en": "Education",
+        "fr": "Éducation"
+      },
+      "img": "img/classdjib.webp",
+      "url": "https://classdjib.vercel.app",
+      "code": "https://github.com/ThegreatHamza/ClassDjib",
+      "tall": true,
+      "text": {
+        "en": "A phone-first classroom for Djiboutian teachers: join codes, lessons, assignments, grading and attendance. Quizzes are graded on the server, so answers never reach the browser.",
+        "fr": "Une classe en ligne pensée pour le téléphone : codes d'accès, cours, devoirs, notes et présences. Les quiz sont corrigés côté serveur, les réponses n'arrivent jamais dans le navigateur."
+      },
+      "stack": [
+        "React",
+        "TypeScript",
+        "Supabase Auth",
+        "RLS",
+        "RPC"
+      ]
+    },
+    {
+      "name": "ChiefPlanner",
+      "kind": {
+        "en": "Tool for site engineers",
+        "fr": "Outil pour ingénieurs"
+      },
+      "img": "img/chief.webp",
+      "url": "https://chiefplanner.vercel.app",
+      "text": {
+        "en": "Gantt planning with FS, SS, FF and SF dependencies and the critical path. Everything is saved in the browser, no server needed.",
+        "fr": "Planning Gantt avec liens FD, DD, FF et DF et chemin critique. Tout est enregistré dans le navigateur, sans serveur."
+      },
+      "stack": [
+        "JavaScript",
+        "FR / EN"
+      ]
+    },
+    {
+      "name": "HAMZAMETREUR",
+      "kind": {
+        "en": "Tool for estimators",
+        "fr": "Outil pour métreurs"
+      },
+      "img": "img/metreur.webp",
+      "url": "https://hamzametreur.vercel.app",
+      "text": {
+        "en": "Quantity takeoff and a priced bill of quantities in DJF, exported to Excel.",
+        "fr": "Avant-métré et devis quantitatif et estimatif en DJF, exporté vers Excel."
+      },
+      "stack": [
+        "JavaScript",
+        "SheetJS"
+      ]
+    },
+    {
+      "name": "Appetito",
+      "kind": {
+        "en": "Restaurant website",
+        "fr": "Site de restaurant"
+      },
+      "img": "img/apetito.webp",
+      "url": "https://appetito-restaurant.vercel.app",
+      "text": {
+        "en": "Menu, family platters and WhatsApp ordering in French, Arabic and English.",
+        "fr": "Carte, plateaux familiaux et commande WhatsApp en français, arabe et anglais."
+      },
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    }
+  ],
+  "more": [
+    {
+      "name": "KiroDjib",
+      "url": "https://kirodjib.vercel.app",
+      "stack": "JavaScript, Supabase",
+      "text": {
+        "en": "Rental listings with owner dashboards, photo compression in the browser and admin moderation.",
+        "fr": "Annonces de location avec espace propriétaire, compression des photos dans le navigateur et modération."
+      }
+    },
+    {
+      "name": "Macalin",
+      "url": "https://macalin.vercel.app",
+      "stack": "JavaScript, Supabase",
+      "text": {
+        "en": "Private tutor marketplace by subject, level and district, with tutor subscriptions.",
+        "fr": "Annuaire de professeurs particuliers par matière, niveau et quartier, avec abonnements."
+      }
+    },
+    {
+      "name": "BatiPrix",
+      "url": "https://github.com/ThegreatHamza/BatiPrix",
+      "stack": "JavaScript, Supabase",
+      "text": {
+        "en": "Daily building-material price board fed by suppliers, with paid access to buyer leads.",
+        "fr": "Prix des matériaux de construction mis à jour par les fournisseurs, avec accès payant aux demandes d'acheteurs."
+      }
+    },
+    {
+      "name": "Civil Engineer Tools",
+      "url": "https://civilengineertools.vercel.app",
+      "stack": "React, Vite, PWA",
+      "text": {
+        "en": "Installable offline toolkit of construction calculators and unit converters.",
+        "fr": "Boîte à outils installable et hors ligne : calculs de construction et conversions."
+      }
+    },
+    {
+      "name": "XirfadNet",
+      "url": "",
+      "stack": "React, Supabase",
+      "text": {
+        "en": "Connects construction workers with employers; phone-only sign-up. In progress.",
+        "fr": "Met en relation ouvriers du bâtiment et employeurs ; inscription par téléphone. En cours."
+      }
+    },
+    {
+      "name": "16 business websites",
+      "nameFr": "16 sites d'entreprises",
+      "url": "",
+      "stack": "HTML, CSS, JavaScript",
+      "text": {
+        "en": "Demo sites for hotels, cafés, clinics, spas and shops in Djibouti, built and deployed by my website agent.",
+        "fr": "Sites de démonstration pour hôtels, cafés, cliniques, spas et boutiques à Djibouti, créés et déployés par mon agent web."
+      }
+    },
+    {
+      "name": "ReciShare",
+      "url": "https://github.com/ThegreatHamza/ReciShare",
+      "stack": "React, TypeScript, Supabase",
+      "text": {
+        "en": "Recipe-sharing app with likes, comments, follows and optimistic updates.",
+        "fr": "Application de partage de recettes avec likes, commentaires, abonnements et mises à jour optimistes."
+      }
+    }
+  ],
+  "automations": [
+    {
+      "title": {
+        "en": "Telegram admin assistant",
+        "fr": "Assistant administratif sur Telegram"
+      },
+      "text": {
+        "en": "I send a task to a Telegram bot. An AI model decides what is needed, then writes the email, creates the Google Doc or builds the spreadsheet, and replies when it is done.",
+        "fr": "J'envoie une tâche à un bot Telegram. Un modèle d'IA décide de ce qu'il faut faire, rédige l'e-mail, crée le Google Doc ou construit le tableur, puis répond quand c'est fait."
+      },
+      "stack": "Make.com, Telegram, OpenRouter, Google Docs, Sheets, Gmail"
+    },
+    {
+      "title": {
+        "en": "Ten sector automations",
+        "fr": "Dix automatisations sectorielles"
+      },
+      "text": {
+        "en": "Ready-to-sell AI workflows for local trades: quotes for hardware stores, customs file checks, car-rental bookings, listings in French, Arabic and Somali, hotel review replies, clinic appointments and more.",
+        "fr": "Workflows IA prêts à vendre aux métiers locaux : devis de quincaillerie, contrôle de dossiers de transit, réservations de location de voitures, annonces en français, arabe et somali, réponses aux avis d'hôtel, rendez-vous de clinique et plus."
+      },
+      "stack": "Make.com, OpenRouter"
+    },
+    {
+      "title": {
+        "en": "Daily site reports",
+        "fr": "Rapports de chantier quotidiens"
+      },
+      "text": {
+        "en": "Supervisors fill a Google Form; AI writes the summary; the report is logged in Sheets and emailed to the manager, with a weekly roll-up.",
+        "fr": "Les chefs de chantier remplissent un Google Form ; l'IA rédige la synthèse ; le rapport est archivé dans Sheets et envoyé au responsable, avec un bilan hebdomadaire."
+      },
+      "stack": "Make.com, Google Forms, Sheets, Gmail"
+    },
+    {
+      "title": {
+        "en": "WhatsApp receptionist",
+        "fr": "Réceptionniste WhatsApp"
+      },
+      "text": {
+        "en": "Answers customers on WhatsApp Business, built on Make with OpenAI and on my own n8n server with the Meta Cloud API and Gemini.",
+        "fr": "Répond aux clients sur WhatsApp Business, sur Make avec OpenAI et sur mon serveur n8n avec l'API Meta Cloud et Gemini."
+      },
+      "stack": "n8n, Meta Cloud API, Gemini"
+    }
+  ],
+  "agentsRepo": "https://github.com/ThegreatHamza/Hamza-agents",
+  "agents": [
+    {
+      "name": "ingenieur-genie-civil",
+      "text": {
+        "en": "Hand sketch to DXF plans, a priced bill of quantities and a schedule, in French",
+        "fr": "Du croquis à main levée aux plans DXF, au DQE chiffré et au planning, en français"
+      }
+    },
+    {
+      "name": "website-builder",
+      "text": {
+        "en": "Finds businesses with no website, builds one each, deploys to GitHub and Vercel",
+        "fr": "Trouve les entreprises sans site, en crée un pour chacune, le déploie sur GitHub et Vercel"
+      }
+    },
+    {
+      "name": "automation-builder",
+      "text": {
+        "en": "Turns real business problems into zero-cost Make.com automations",
+        "fr": "Transforme de vrais problèmes d'entreprise en automatisations Make.com sans coût"
+      }
+    },
+    {
+      "name": "job-applicant-engineer",
+      "text": {
+        "en": "Finds engineering jobs and prepares tailored applications for one-tap approval",
+        "fr": "Trouve des offres en génie civil et prépare des candidatures à valider d'un geste"
+      }
+    },
+    {
+      "name": "job-applicant-tech",
+      "text": {
+        "en": "Finds developer and automation jobs and prepares applications for one-tap approval",
+        "fr": "Trouve des offres de développeur et d'automatisation et prépare les candidatures"
+      }
+    },
+    {
+      "name": "tender-hunter",
+      "text": {
+        "en": "Finds public and donor-funded tenders and drafts the bid dossier",
+        "fr": "Trouve les appels d'offres publics et des bailleurs et prépare le dossier"
+      }
+    },
+    {
+      "name": "upwork-scout",
+      "text": {
+        "en": "Searches Upwork read-only and drafts proposals for me to submit",
+        "fr": "Cherche sur Upwork en lecture seule et rédige des propositions que je soumets"
+      }
+    },
+    {
+      "name": "ngo-document-services",
+      "text": {
+        "en": "Translations and reports in French, English, Arabic and Somali for NGOs",
+        "fr": "Traductions et rapports en français, anglais, arabe et somali pour les ONG"
+      }
+    },
+    {
+      "name": "teacher-assistant",
+      "text": {
+        "en": "Lessons, exercises and course packs for my construction students",
+        "fr": "Cours, exercices et dossiers pédagogiques pour mes élèves du BTP"
+      }
+    },
+    {
+      "name": "android-app-factory",
+      "text": {
+        "en": "Researches app ideas, then builds and signs the APK",
+        "fr": "Étudie des idées d'applications puis construit et signe l'APK"
+      }
+    },
+    {
+      "name": "content-studio",
+      "text": {
+        "en": "Short videos, posts and carousels that promote my services",
+        "fr": "Vidéos courtes, publications et carrousels pour promouvoir mes services"
+      }
+    },
+    {
+      "name": "pipeline-manager",
+      "text": {
+        "en": "Follow-ups, payment reminders and invoice drafts, never sent without approval",
+        "fr": "Relances, rappels de paiement et brouillons de factures, jamais envoyés sans accord"
+      }
+    },
+    {
+      "name": "local-seo-optimizer",
+      "text": {
+        "en": "Google Maps and social profile audits for local businesses",
+        "fr": "Audits Google Maps et réseaux sociaux pour les commerces locaux"
+      }
+    },
+    {
+      "name": "cyber-checkup",
+      "text": {
+        "en": "Passive, consent-based security check-ups for small organisations",
+        "fr": "Bilans de sécurité passifs et consentis pour les petites structures"
+      }
+    },
+    {
+      "name": "materials-price-bulletin",
+      "text": {
+        "en": "Sourced construction price database and a monthly bulletin",
+        "fr": "Base de prix des matériaux sourcée et bulletin mensuel"
+      }
+    },
+    {
+      "name": "digital-product-maker",
+      "text": {
+        "en": "Construction templates and bundles for my Payhip store",
+        "fr": "Modèles et packs pour le BTP vendus sur ma boutique Payhip"
+      }
+    },
+    {
+      "name": "kdp-book-builder",
+      "text": {
+        "en": "Practical guides and workbooks for Amazon KDP",
+        "fr": "Guides pratiques et cahiers d'exercices pour Amazon KDP"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "when": {
+        "en": "2024 – present",
+        "fr": "2024 – aujourd'hui"
+      },
+      "role": {
+        "en": "Independent web developer and automation builder",
+        "fr": "Développeur web et créateur d'automatisations indépendant"
+      },
+      "org": {
+        "en": "Self-employed, Djibouti",
+        "fr": "Indépendant, Djibouti"
+      },
+      "points": {
+        "en": [
+          "Designed, built and deployed 10+ web applications on Vercel, most with a Supabase backend (Postgres, Auth, row-level security, Edge Functions).",
+          "Built 37 automation scenarios on Make.com and a self-hosted n8n server: Telegram and WhatsApp assistants, document generation, reporting.",
+          "Run a Claude Code orchestrator with 17 specialist agents that research, build and prepare client work for my approval."
+        ],
+        "fr": [
+          "Conception, développement et mise en ligne de plus de 10 applications web sur Vercel, la plupart avec Supabase (Postgres, Auth, sécurité au niveau des lignes, Edge Functions).",
+          "37 scénarios d'automatisation sur Make.com et sur un serveur n8n auto-hébergé : assistants Telegram et WhatsApp, génération de documents, reporting.",
+          "Pilotage d'un orchestrateur Claude Code et de 17 agents spécialisés qui cherchent, construisent et préparent le travail client pour validation."
+        ]
+      }
+    },
+    {
+      "when": {
+        "en": "2021 – present",
+        "fr": "2021 – aujourd'hui"
+      },
+      "role": {
+        "en": "Teacher, Bac Pro Construction et Réhabilitation",
+        "fr": "Enseignant, Bac Pro Construction et Réhabilitation"
+      },
+      "org": {
+        "en": "Lycée Industriel et Commercial (LIC), Djibouti",
+        "fr": "Lycée Industriel et Commercial (LIC), Djibouti"
+      },
+      "points": {
+        "en": [
+          "Teach site organisation and cost estimating to final-year students.",
+          "Automate my own course preparation and school reporting with AI tools."
+        ],
+        "fr": [
+          "Enseignement de l'organisation de chantier et de l'étude de prix en terminale.",
+          "Automatisation de ma préparation de cours et du reporting scolaire avec des outils d'IA."
+        ]
+      }
+    },
+    {
+      "when": {
+        "en": "2018 – present",
+        "fr": "2018 – aujourd'hui"
+      },
+      "role": {
+        "en": "Civil engineer and villa designer",
+        "fr": "Ingénieur en génie civil et concepteur de villas"
+      },
+      "org": {
+        "en": "Djibouti and the Djibouti–Dire Dawa corridor",
+        "fr": "Djibouti et le corridor Djibouti–Dire Dawa"
+      },
+      "points": {
+        "en": [
+          "Plans for 82+ villas, site supervision, project coordination, quantity takeoff and estimating: the domain knowledge behind Tiir, ChiefPlanner and HAMZAMETREUR.",
+          "Background also includes cybersecurity."
+        ],
+        "fr": [
+          "Plans de plus de 82 villas, supervision de chantier, coordination de projets, métrés et chiffrage : le savoir métier derrière Tiir, ChiefPlanner et HAMZAMETREUR.",
+          "Parcours également en cybersécurité."
+        ]
+      }
+    }
+  ],
+  "education": [
+    {
+      "years": "2017 – 2019",
+      "title": {
+        "en": "Civil Engineering Degree (Diplôme d'ingénieur)",
+        "fr": "Diplôme d'ingénieur en génie civil"
+      },
+      "school": {
+        "en": "University of Djibouti",
+        "fr": "Université de Djibouti"
+      }
+    },
+    {
+      "years": "2014 – 2017",
+      "title": {
+        "en": "Bachelor's degree in Engineering Science",
+        "fr": "Licence Sciences pour l'ingénieur"
+      },
+      "school": {
+        "en": "University of Djibouti",
+        "fr": "Université de Djibouti"
+      }
+    }
+  ],
+  "training": [
+    {
+      "name": "The Odin Project",
+      "detail": {
+        "en": "Foundations and Full Stack JavaScript",
+        "fr": "Foundations et Full Stack JavaScript"
+      }
+    },
+    {
+      "name": "Make Academy",
+      "detail": {
+        "en": "Make Foundation and Make Basics",
+        "fr": "Make Foundation et Make Basics"
+      }
+    },
+    {
+      "name": "Python for Everybody",
+      "detail": {
+        "en": "University of Michigan, Coursera",
+        "fr": "Université du Michigan, Coursera"
+      }
+    },
+    {
+      "name": "CS50's Introduction to Programming with Python",
+      "detail": {
+        "en": "Harvard University",
+        "fr": "Université Harvard"
+      }
+    },
+    {
+      "name": "100 Days of Code: Python Pro Bootcamp",
+      "detail": {
+        "en": "Dr Angela Yu, Udemy",
+        "fr": "Dr Angela Yu, Udemy"
+      }
+    },
+    {
+      "name": "ChatGPT Prompt Engineering for Developers",
+      "detail": {
+        "en": "DeepLearning.AI with OpenAI",
+        "fr": "DeepLearning.AI avec OpenAI"
+      }
+    },
+    {
+      "name": "Prompt Engineering Specialization",
+      "detail": {
+        "en": "Vanderbilt University, Coursera",
+        "fr": "Université Vanderbilt, Coursera"
+      }
+    }
+  ],
+  "skills": [
+    {
+      "group": {
+        "en": "Front end",
+        "fr": "Front-end"
+      },
+      "items": {
+        "en": "HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, shadcn/ui, PWA, right-to-left layouts",
+        "fr": "HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, shadcn/ui, PWA, interfaces de droite à gauche"
+      }
+    },
+    {
+      "group": {
+        "en": "Back end and data",
+        "fr": "Back-end et données"
+      },
+      "items": "Supabase (Postgres, Auth, RLS, Storage, Realtime, Edge Functions), SQL, Zod, SheetJS, Python"
+    },
+    {
+      "group": {
+        "en": "AI and agents",
+        "fr": "IA et agents"
+      },
+      "items": "Claude Code, subagents, MCP, prompt engineering, OpenRouter, OpenAI and Gemini APIs"
+    },
+    {
+      "group": {
+        "en": "Automation",
+        "fr": "Automatisation"
+      },
+      "items": "Make.com, n8n (self-hosted), webhooks, Telegram and WhatsApp bots, Google Workspace"
+    },
+    {
+      "group": {
+        "en": "Delivery",
+        "fr": "Mise en ligne"
+      },
+      "items": "Git, GitHub, Vercel, Docker basics, VPS"
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "en": "French",
+        "fr": "Français"
+      },
+      "level": {
+        "en": "Excellent",
+        "fr": "Excellent"
+      }
+    },
+    {
+      "name": {
+        "en": "English",
+        "fr": "Anglais"
+      },
+      "level": {
+        "en": "Excellent",
+        "fr": "Excellent"
+      }
+    },
+    {
+      "name": {
+        "en": "Somali",
+        "fr": "Somali"
+      },
+      "level": {
+        "en": "Fluent",
+        "fr": "Courant"
+      }
+    },
+    {
+      "name": {
+        "en": "Arabic",
+        "fr": "Arabe"
+      },
+      "level": {
+        "en": "Intermediate",
+        "fr": "Intermédiaire"
+      }
+    }
+  ]
+}
